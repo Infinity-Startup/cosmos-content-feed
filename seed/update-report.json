@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T20:45:32.011679+00:00",
+  "checkedAt": "2026-11-29T02:11:23.092080+00:00",
   "titlesTotal": 121,
   "titlesChecked": 3,
   "titlesUpdated": 0,
@@ -8,40 +8,22 @@
   "status": "blocked",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-overgeared",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-the-s-classes-that-i-raised",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-return-of-the-disaster-class-hero",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
       "titleId": "asura-manhwa-suicide-hunter",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-myst-might-mayhem",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-mount-hua",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-21T05:23:58.251948+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-deadbeat-noble",
@@ -666,6 +648,24 @@
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
       "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-overgeared",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-the-s-classes-that-i-raised",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-return-of-the-disaster-class-hero",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
     }
   ],
   "titleChecks": {
@@ -730,15 +730,15 @@
       "status": "retained"
     },
     "asura-manhwa-suicide-hunter": {
-      "lastAttemptAt": "2026-11-21T05:27:22.652955+00:00",
+      "lastAttemptAt": "2026-11-29T02:11:23.092080+00:00",
       "status": "retained"
     },
     "asura-manhwa-myst-might-mayhem": {
-      "lastAttemptAt": "2026-11-21T05:27:22.652955+00:00",
+      "lastAttemptAt": "2026-11-29T02:11:23.092080+00:00",
       "status": "retained"
     },
     "asura-manhwa-mount-hua": {
-      "lastAttemptAt": "2026-11-21T05:27:22.652955+00:00",
+      "lastAttemptAt": "2026-11-29T02:11:23.092080+00:00",
       "status": "retained"
     },
     "asura-manhwa-deadbeat-noble": {
