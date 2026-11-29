@@ -1,47 +1,29 @@
 {
-  "checkedAt": "2026-11-29T10:33:04.285992+00:00",
+  "checkedAt": "2026-11-29T19:21:46.951935+00:00",
   "titlesTotal": 121,
   "titlesChecked": 3,
   "titlesUpdated": 0,
-  "titlesAlreadyFresh": 11,
-  "titlesRetained": 110,
+  "titlesAlreadyFresh": 0,
+  "titlesRetained": 121,
   "status": "blocked",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-deadbeat-noble",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-swordmaster-son",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-the-grand-duke-of-the-norths-crazy-son-in-law",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-17T02:22:28.715096+00:00",
-      "deferred": false
-    },
-    {
       "titleId": "asura-manhwa-blade-of-the-discarded",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-17T02:22:28.715096+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-the-genius-knight-of-a-fallen-race",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-17T02:22:28.715096+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-monster-s-streamer-star",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-17T02:22:28.715096+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-estate-developer",
@@ -614,6 +596,72 @@
       "deferred": true
     },
     {
+      "titleId": "regressor-blind-saint",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-first-prince",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-demon-king",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-shepherd-wizard",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-28T13:08:21.230091+00:00",
+      "deferred": true
+    },
+    {
       "titleId": "asura-manhwa-barbarian",
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
@@ -666,52 +714,70 @@
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-21T05:23:58.251948+00:00",
       "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-deadbeat-noble",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-swordmaster-son",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-the-grand-duke-of-the-norths-crazy-son-in-law",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-17T02:22:28.715096+00:00",
+      "deferred": true
     }
   ],
   "titleChecks": {
     "regressor-blind-saint": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-first-prince": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-raising-villains": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-black-badger": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-demon-king": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-copying-skills": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-ode-brave": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-solo-swordmaster": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-star-swordmaster": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-regressing-knight": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-shepherd-wizard": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-manhwa-barbarian": {
       "lastAttemptAt": "2026-11-28T13:08:21.230091+00:00",
@@ -998,15 +1064,15 @@
       "status": "retained"
     },
     "asura-manhwa-blade-of-the-discarded": {
-      "lastAttemptAt": "2026-11-21T23:24:57.611063+00:00",
+      "lastAttemptAt": "2026-11-29T19:21:46.951935+00:00",
       "status": "retained"
     },
     "asura-manhwa-the-genius-knight-of-a-fallen-race": {
-      "lastAttemptAt": "2026-11-21T23:24:57.611063+00:00",
+      "lastAttemptAt": "2026-11-29T19:21:46.951935+00:00",
       "status": "retained"
     },
     "asura-manhwa-monster-s-streamer-star": {
-      "lastAttemptAt": "2026-11-21T23:24:57.611063+00:00",
+      "lastAttemptAt": "2026-11-29T19:21:46.951935+00:00",
       "status": "retained"
     },
     "asura-manhwa-the-newbie-civil-servant-hunts-villains-before-goi": {
