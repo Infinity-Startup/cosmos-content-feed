@@ -2353,6 +2353,174 @@
         "sharpness": 4879.04,
         "reviewed": true
       }
+    },
+    "60": {
+      "chapterUrl": "https://asurascans.com/comics/the-novels-extra-remake-7ba78ec7/chapter/60",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-novels-extra-remake/60/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-novels-extra-remake/60-portrait-v5-9cc98595f9f8.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.855,
+        "faceHash": "d6203cad7fce410e",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          280,
+          7806,
+          581,
+          8107
+        ],
+        "sourceSize": [
+          800,
+          14550
+        ],
+        "detectedFace": [
+          275.879,
+          7837.109,
+          261.523,
+          239.648
+        ],
+        "outsideFaceWhiteFraction": 0.01703,
+        "largestWhiteRegion": 0.00781,
+        "sharpness": 3813.23,
+        "reviewed": true
+      }
+    },
+    "61": {
+      "chapterUrl": "https://asurascans.com/comics/the-novels-extra-remake-7ba78ec7/chapter/61",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-novels-extra-remake/61/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-novels-extra-remake/61-portrait-v5-500a1e333901.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8564,
+        "faceHash": "84447f9ff8994178",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          130,
+          10984,
+          515,
+          11369
+        ],
+        "sourceSize": [
+          800,
+          14935
+        ],
+        "detectedFace": [
+          201.855,
+          11028.125,
+          293.164,
+          296.484
+        ],
+        "outsideFaceWhiteFraction": 0.04686,
+        "largestWhiteRegion": 0.01735,
+        "sharpness": 3764.28,
+        "reviewed": true
+      }
+    },
+    "62": {
+      "chapterUrl": "https://asurascans.com/comics/the-novels-extra-remake-7ba78ec7/chapter/62",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-novels-extra-remake/62/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-novels-extra-remake/62-portrait-v5-994d06289424.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.855,
+        "faceHash": "92097bdea5183c5d",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          237,
+          13194,
+          578,
+          13535
+        ],
+        "sourceSize": [
+          800,
+          15126
+        ],
+        "detectedFace": [
+          292.578,
+          13216.211,
+          279.688,
+          296.289
+        ],
+        "outsideFaceWhiteFraction": 0.01373,
+        "largestWhiteRegion": 0.00783,
+        "sharpness": 5361.26,
+        "reviewed": true
+      }
+    },
+    "63": {
+      "chapterUrl": "https://asurascans.com/comics/the-novels-extra-remake-7ba78ec7/chapter/63",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-novels-extra-remake/63/002.webp?v=1773391676",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-novels-extra-remake/63-portrait-v5-3106b4003b51.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8765,
+        "faceHash": "e3166db98e811ab9",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          286,
+          13476,
+          542,
+          13732
+        ],
+        "sourceSize": [
+          800,
+          14721
+        ],
+        "detectedFace": [
+          324.512,
+          13509.18,
+          179.883,
+          189.453
+        ],
+        "outsideFaceWhiteFraction": 0.00192,
+        "largestWhiteRegion": 0.00101,
+        "sharpness": 2974.5,
+        "reviewed": true
+      }
     }
   }
 }

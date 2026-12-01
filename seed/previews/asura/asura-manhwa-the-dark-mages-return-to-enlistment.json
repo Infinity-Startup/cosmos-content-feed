@@ -2269,6 +2269,48 @@
         "sharpness": 2333.11,
         "reviewed": true
       }
+    },
+    "64": {
+      "chapterUrl": "https://asurascans.com/comics/the-dark-mages-return-to-enlistment-7ba78ec7/chapter/64",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-dark-mages-return-to-enlistment/64/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-dark-mages-return-to-enlistment/64-portrait-v5-53047f3b6781.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8716,
+        "faceHash": "80d80bc7d79a3f1c",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          228,
+          3536,
+          484,
+          3792
+        ],
+        "sourceSize": [
+          800,
+          12515
+        ],
+        "detectedFace": [
+          283.984,
+          3603.516,
+          144.922,
+          141.406
+        ],
+        "outsideFaceWhiteFraction": 0.05179,
+        "largestWhiteRegion": 0.0177,
+        "sharpness": 8975.82,
+        "reviewed": true
+      }
     }
   }
 }

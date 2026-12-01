@@ -2521,6 +2521,174 @@
         "sharpness": 1550.83,
         "reviewed": true
       }
+    },
+    "76": {
+      "chapterUrl": "https://asurascans.com/comics/the-tutorial-is-too-hard-7ba78ec7/chapter/76",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-tutorial-is-too-hard/76/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-tutorial-is-too-hard/76-portrait-v5-f484456252f7.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8687,
+        "faceHash": "80707d8fa2deb23c",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          503,
+          1969,
+          792,
+          2258
+        ],
+        "sourceSize": [
+          800,
+          13171
+        ],
+        "detectedFace": [
+          552.148,
+          2002.246,
+          191.016,
+          222.07
+        ],
+        "outsideFaceWhiteFraction": 0.00021,
+        "largestWhiteRegion": 8e-05,
+        "sharpness": 1864.52,
+        "reviewed": true
+      }
+    },
+    "77": {
+      "chapterUrl": "https://asurascans.com/comics/the-tutorial-is-too-hard-7ba78ec7/chapter/77",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-tutorial-is-too-hard/77/006.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-tutorial-is-too-hard/77-portrait-v5-906e556ea559.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8618,
+        "faceHash": "d23d2bc6f5cc3805",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          0,
+          14160,
+          276,
+          14436
+        ],
+        "sourceSize": [
+          800,
+          15000
+        ],
+        "detectedFace": [
+          0.098,
+          14191.504,
+          148.34,
+          212.305
+        ],
+        "outsideFaceWhiteFraction": 0.01381,
+        "largestWhiteRegion": 0.00412,
+        "sharpness": 1175.08,
+        "reviewed": true
+      }
+    },
+    "80": {
+      "chapterUrl": "https://asurascans.com/comics/the-tutorial-is-too-hard-7ba78ec7/chapter/80",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-tutorial-is-too-hard/80/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-tutorial-is-too-hard/80-portrait-v5-62a05d011a7a.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8521,
+        "faceHash": "8f1824c37a5db2ae",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          460,
+          10197,
+          800,
+          10537
+        ],
+        "sourceSize": [
+          800,
+          15000
+        ],
+        "detectedFace": [
+          529.688,
+          10236.23,
+          217.188,
+          261.914
+        ],
+        "outsideFaceWhiteFraction": 0.03014,
+        "largestWhiteRegion": 0.01172,
+        "sharpness": 3222.27,
+        "reviewed": true
+      }
+    },
+    "81": {
+      "chapterUrl": "https://asurascans.com/comics/the-tutorial-is-too-hard-7ba78ec7/chapter/81",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-tutorial-is-too-hard/81/003.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-tutorial-is-too-hard/81-portrait-v5-7a321562ca5d.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8511,
+        "faceHash": "995265c73189e59e",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          115,
+          2102,
+          404,
+          2391
+        ],
+        "sourceSize": [
+          800,
+          14717
+        ],
+        "detectedFace": [
+          159.375,
+          2121.094,
+          244.922,
+          251.562
+        ],
+        "outsideFaceWhiteFraction": 0.01712,
+        "largestWhiteRegion": 0.00995,
+        "sharpness": 5024.37,
+        "reviewed": true
+      }
     }
   }
 }

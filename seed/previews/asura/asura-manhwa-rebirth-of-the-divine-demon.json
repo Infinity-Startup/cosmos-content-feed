@@ -2185,6 +2185,48 @@
         "sharpness": 1287.92,
         "reviewed": true
       }
+    },
+    "61": {
+      "chapterUrl": "https://asurascans.com/comics/rebirth-of-the-divine-demon-7ba78ec7/chapter/61",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/rebirth-of-the-divine-demon/61/93c27c.webp?v=1794708414",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-rebirth-of-the-divine-demon/61-portrait-v5-9cc4fb3a804a.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8608,
+        "faceHash": "c626399be06d4f58",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          212,
+          4967,
+          519,
+          5274
+        ],
+        "sourceSize": [
+          900,
+          16000
+        ],
+        "detectedFace": [
+          247.742,
+          5006.58,
+          236.206,
+          227.417
+        ],
+        "outsideFaceWhiteFraction": 0.0006,
+        "largestWhiteRegion": 0.0005,
+        "sharpness": 1018.06,
+        "reviewed": true
+      }
     }
   }
 }

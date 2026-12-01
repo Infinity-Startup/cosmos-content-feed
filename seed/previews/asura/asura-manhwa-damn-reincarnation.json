@@ -2227,6 +2227,132 @@
         "sharpness": 2352.0,
         "reviewed": true
       }
+    },
+    "61": {
+      "chapterUrl": "https://asurascans.com/comics/damn-reincarnation-7ba78ec7/chapter/61",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/damn-reincarnation/61/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-damn-reincarnation/61-portrait-v5-dc4ac60d5be3.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8525,
+        "faceHash": "97e07a8787ba06d8",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          204,
+          3945,
+          525,
+          4266
+        ],
+        "sourceSize": [
+          800,
+          14547
+        ],
+        "detectedFace": [
+          252.246,
+          3982.227,
+          224.414,
+          247.266
+        ],
+        "outsideFaceWhiteFraction": 0.02592,
+        "largestWhiteRegion": 0.00529,
+        "sharpness": 2826.99,
+        "reviewed": true
+      }
+    },
+    "62": {
+      "chapterUrl": "https://asurascans.com/comics/damn-reincarnation-7ba78ec7/chapter/62",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/damn-reincarnation/62/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-damn-reincarnation/62-portrait-v5-790ad0a45f12.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8564,
+        "faceHash": "9fa063d4629a63cb",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          353,
+          4293,
+          653,
+          4593
+        ],
+        "sourceSize": [
+          800,
+          14952
+        ],
+        "detectedFace": [
+          387.891,
+          4338.477,
+          230.469,
+          208.594
+        ],
+        "outsideFaceWhiteFraction": 0.01842,
+        "largestWhiteRegion": 0.00691,
+        "sharpness": 3461.21,
+        "reviewed": true
+      }
+    },
+    "63": {
+      "chapterUrl": "https://asurascans.com/comics/damn-reincarnation-7ba78ec7/chapter/63",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/damn-reincarnation/63/002.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-damn-reincarnation/63-portrait-v5-9e102cff80f9.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8638,
+        "faceHash": "d2f46dcb90b9e308",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          312,
+          8029,
+          568,
+          8285
+        ],
+        "sourceSize": [
+          800,
+          11790
+        ],
+        "detectedFace": [
+          364.648,
+          8069.922,
+          150.391,
+          153.125
+        ],
+        "outsideFaceWhiteFraction": 0.03831,
+        "largestWhiteRegion": 0.00816,
+        "sharpness": 1454.06,
+        "reviewed": true
+      }
     }
   }
 }
