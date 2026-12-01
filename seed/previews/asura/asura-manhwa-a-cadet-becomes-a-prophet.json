@@ -2353,6 +2353,132 @@
         "sharpness": 1779.61,
         "reviewed": true
       }
+    },
+    "65": {
+      "chapterUrl": "https://asurascans.com/comics/a-cadet-becomes-a-prophet-7ba78ec7/chapter/65",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/a-cadet-becomes-a-prophet/65/71c5e1.webp?v=1792158593",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-a-cadet-becomes-a-prophet/65-portrait-v5-291b379e1aba.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8687,
+        "faceHash": "d5c47ad731183659",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          7,
+          12223,
+          301,
+          12517
+        ],
+        "sourceSize": [
+          900,
+          16000
+        ],
+        "detectedFace": [
+          48.724,
+          12257.227,
+          210.608,
+          226.538
+        ],
+        "outsideFaceWhiteFraction": 0.00031,
+        "largestWhiteRegion": 0.00012,
+        "sharpness": 3208.09,
+        "reviewed": true
+      }
+    },
+    "66": {
+      "chapterUrl": "https://asurascans.com/comics/a-cadet-becomes-a-prophet-7ba78ec7/chapter/66",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/a-cadet-becomes-a-prophet/66/0c4f30.webp?v=1792962563",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-a-cadet-becomes-a-prophet/66-portrait-v5-d0ac0a816079.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8687,
+        "faceHash": "94ac6a86f51ce599",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          349,
+          1962,
+          605,
+          2218
+        ],
+        "sourceSize": [
+          900,
+          3422
+        ],
+        "detectedFace": [
+          396.826,
+          2007.202,
+          159.961,
+          164.795
+        ],
+        "outsideFaceWhiteFraction": 0.00458,
+        "largestWhiteRegion": 0.00177,
+        "sharpness": 3976.37,
+        "reviewed": true
+      }
+    },
+    "67": {
+      "chapterUrl": "https://asurascans.com/comics/a-cadet-becomes-a-prophet-7ba78ec7/chapter/67",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/a-cadet-becomes-a-prophet/67/c57a7e.webp?v=1793448647",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-a-cadet-becomes-a-prophet/67-portrait-v5-1cba16649a25.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8594,
+        "faceHash": "8e4f33a1b09e4ccd",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          303,
+          12419,
+          702,
+          12818
+        ],
+        "sourceSize": [
+          900,
+          16000
+        ],
+        "detectedFace": [
+          348.706,
+          12467.175,
+          307.178,
+          301.685
+        ],
+        "outsideFaceWhiteFraction": 0.03818,
+        "largestWhiteRegion": 0.01514,
+        "sharpness": 2435.47,
+        "reviewed": true
+      }
     }
   }
 }

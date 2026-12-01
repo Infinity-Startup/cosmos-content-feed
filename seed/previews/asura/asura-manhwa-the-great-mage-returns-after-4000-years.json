@@ -1975,6 +1975,48 @@
         "sharpness": 913.12,
         "reviewed": true
       }
+    },
+    "65": {
+      "chapterUrl": "https://asurascans.com/comics/the-great-mage-returns-after-4000-years-7ba78ec7/chapter/65",
+      "sourceImageUrl": "https://cdn.asurascans.com/asura-images/chapters/the-great-mage-returns-after-4000-years/65/004.webp?v=1770499638",
+      "image": {
+        "uri": "https://infinity-startup.github.io/cosmos-content-feed/portraits/asura-manhwa-the-great-mage-returns-after-4000-years/65-portrait-v5-502885b54121.webp"
+      },
+      "quality": {
+        "version": 5,
+        "width": 384,
+        "height": 384,
+        "textRegions": 0,
+        "textScreening": "multilingual-context-and-regions",
+        "faceConfidence": 0.8667,
+        "faceHash": "d5bc6997c01923d9",
+        "recognitionLanguages": [
+          "ko-KR",
+          "en-US",
+          "ja-JP",
+          "zh-Hans"
+        ],
+        "sourceCrop": [
+          246,
+          395,
+          544,
+          693
+        ],
+        "sourceSize": [
+          800,
+          5303
+        ],
+        "detectedFace": [
+          295.703,
+          429.102,
+          198.047,
+          229.297
+        ],
+        "outsideFaceWhiteFraction": 0.02133,
+        "largestWhiteRegion": 0.0041,
+        "sharpness": 1343.28,
+        "reviewed": true
+      }
     }
   }
 }
