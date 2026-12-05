@@ -1,28 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T12:06:52.023110+00:00",
+  "checkedAt": "2026-12-05T20:37:03.737034+00:00",
   "titles": {
-    "asura-manhwa-breakers": {
-      "seriesUrl": "https://asurascans.com/comics/breakers-7ba78ec7",
-      "chapterCount": 131,
-      "checkedAt": "2026-11-17T02:25:34.261851+00:00",
-      "firstChapter": 1,
-      "latestPublishedAt": "2026-11-15T00:09:06.661688Z"
-    },
-    "asura-manhwa-a-wimps-strategy-guide-to-conquer-the-tower": {
-      "seriesUrl": "https://asurascans.com/comics/a-wimps-strategy-guide-to-conquer-the-tower-7ba78ec7",
-      "chapterCount": 55,
-      "checkedAt": "2026-11-17T02:25:34.261851+00:00",
-      "firstChapter": 1,
-      "latestPublishedAt": "2026-11-14T23:45:46.388577Z"
-    },
-    "asura-manhwa-regression-of-the-yong-clan-heir": {
-      "seriesUrl": "https://asurascans.com/comics/regression-of-the-yong-clan-heir-7ba78ec7",
-      "chapterCount": 69,
-      "checkedAt": "2026-11-17T02:25:34.261851+00:00",
-      "firstChapter": 1,
-      "latestPublishedAt": "2026-11-14T23:40:58.458319Z"
-    },
     "asura-manhwa-absolute-sword-sense": {
       "seriesUrl": "https://asurascans.com/comics/absolute-sword-sense-bd5bdaf8",
       "chapterCount": 209,
@@ -817,6 +796,27 @@
       "checkedAt": "2026-11-17T02:25:34.261851+00:00",
       "firstChapter": 1,
       "latestPublishedAt": "2026-11-15T00:21:10.677712Z"
+    },
+    "asura-manhwa-breakers": {
+      "seriesUrl": "https://asurascans.com/comics/breakers-7ba78ec7",
+      "chapterCount": 131,
+      "checkedAt": "2026-11-17T02:25:34.261851+00:00",
+      "firstChapter": 1,
+      "latestPublishedAt": "2026-11-15T00:09:06.661688Z"
+    },
+    "asura-manhwa-a-wimps-strategy-guide-to-conquer-the-tower": {
+      "seriesUrl": "https://asurascans.com/comics/a-wimps-strategy-guide-to-conquer-the-tower-7ba78ec7",
+      "chapterCount": 55,
+      "checkedAt": "2026-11-17T02:25:34.261851+00:00",
+      "firstChapter": 1,
+      "latestPublishedAt": "2026-11-14T23:45:46.388577Z"
+    },
+    "asura-manhwa-regression-of-the-yong-clan-heir": {
+      "seriesUrl": "https://asurascans.com/comics/regression-of-the-yong-clan-heir-7ba78ec7",
+      "chapterCount": 69,
+      "checkedAt": "2026-11-17T02:25:34.261851+00:00",
+      "firstChapter": 1,
+      "latestPublishedAt": "2026-11-14T23:40:58.458319Z"
     }
   }
 }
