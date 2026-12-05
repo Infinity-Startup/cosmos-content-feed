@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T02:29:27.372689+00:00",
+  "checkedAt": "2026-12-05T12:06:52.023110+00:00",
   "titlesTotal": 121,
   "titlesChecked": 3,
   "titlesUpdated": 0,
@@ -8,40 +8,22 @@
   "status": "blocked",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-the-dark-mages-return-to-enlistment",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-genius-prismatic-mage",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-im-gonna-annihilate-this-land",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
-      "deferred": false
-    },
-    {
       "titleId": "asura-manhwa-breakers",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-a-wimps-strategy-guide-to-conquer-the-tower",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-regression-of-the-yong-clan-heir",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-absolute-sword-sense",
@@ -732,6 +714,24 @@
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
       "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-the-dark-mages-return-to-enlistment",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-genius-prismatic-mage",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-im-gonna-annihilate-this-land",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
+      "deferred": true
     }
   ],
   "titleChecks": {
@@ -1196,15 +1196,15 @@
       "status": "retained"
     },
     "asura-manhwa-breakers": {
-      "lastAttemptAt": "2026-11-25T03:30:01.955220+00:00",
+      "lastAttemptAt": "2026-12-05T12:06:52.023110+00:00",
       "status": "retained"
     },
     "asura-manhwa-a-wimps-strategy-guide-to-conquer-the-tower": {
-      "lastAttemptAt": "2026-11-25T03:30:01.955220+00:00",
+      "lastAttemptAt": "2026-12-05T12:06:52.023110+00:00",
       "status": "retained"
     },
     "asura-manhwa-regression-of-the-yong-clan-heir": {
-      "lastAttemptAt": "2026-11-25T03:30:01.955220+00:00",
+      "lastAttemptAt": "2026-12-05T12:06:52.023110+00:00",
       "status": "retained"
     },
     "asura-manhwa-echoes-of-the-reverse-planet": {
