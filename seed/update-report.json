@@ -1,47 +1,29 @@
 {
-  "checkedAt": "2026-12-07T02:37:00.942281+00:00",
+  "checkedAt": "2026-12-07T13:45:21.664152+00:00",
   "titlesTotal": 121,
   "titlesChecked": 3,
   "titlesUpdated": 0,
-  "titlesAlreadyFresh": 5,
-  "titlesRetained": 116,
+  "titlesAlreadyFresh": 0,
+  "titlesRetained": 121,
   "status": "blocked",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-return-of-the-unrivaled-spear-knight",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-regressing-with-the-kings-power",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-logging-10000-years-into-the-future",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
       "titleId": "asura-manhwa-the-return-of-the-crazy-demon",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-the-hero-returns",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-doctors-rebirth",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-terminally-ill-genius-dark-knight",
@@ -686,6 +668,36 @@
       "deferred": true
     },
     {
+      "titleId": "asura-novel-scheming-demon",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
+      "deferred": true
+    },
+    {
       "titleId": "asura-manhwa-murim-login",
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
@@ -699,6 +711,24 @@
     },
     {
       "titleId": "asura-manhwa-reincarnation-of-the-fist-king",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-return-of-the-unrivaled-spear-knight",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-regressing-with-the-kings-power",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-logging-10000-years-into-the-future",
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
       "deferred": true
@@ -851,23 +881,23 @@
     },
     "asura-novel-scheming-demon": {
       "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-limitless-predation": {
       "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-gallery-wild": {
       "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-dungeon-painter": {
       "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-novel-roleplayer": {
       "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "fresh_today"
+      "status": "retained"
     },
     "asura-manhwa-murim-login": {
       "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
@@ -894,15 +924,15 @@
       "status": "retained"
     },
     "asura-manhwa-the-return-of-the-crazy-demon": {
-      "lastAttemptAt": "2026-11-26T02:59:35.916741+00:00",
+      "lastAttemptAt": "2026-12-07T13:45:21.664152+00:00",
       "status": "retained"
     },
     "asura-manhwa-the-hero-returns": {
-      "lastAttemptAt": "2026-11-26T02:59:35.916741+00:00",
+      "lastAttemptAt": "2026-12-07T13:45:21.664152+00:00",
       "status": "retained"
     },
     "asura-manhwa-doctors-rebirth": {
-      "lastAttemptAt": "2026-11-26T02:59:35.916741+00:00",
+      "lastAttemptAt": "2026-12-07T13:45:21.664152+00:00",
       "status": "retained"
     },
     "asura-manhwa-terminally-ill-genius-dark-knight": {
