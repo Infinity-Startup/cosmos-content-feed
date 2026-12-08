@@ -1,113 +1,35 @@
 {
-  "checkedAt": "2026-12-07T13:45:21.664152+00:00",
+  "checkedAt": "2026-12-08T02:47:20.106108+00:00",
   "titlesTotal": 121,
-  "titlesChecked": 3,
-  "titlesUpdated": 0,
+  "titlesChecked": 14,
+  "titlesUpdated": 10,
   "titlesAlreadyFresh": 0,
-  "titlesRetained": 121,
-  "status": "blocked",
+  "titlesRetained": 111,
+  "status": "partial",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-the-return-of-the-crazy-demon",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-the-hero-returns",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-doctors-rebirth",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
       "titleId": "asura-manhwa-terminally-ill-genius-dark-knight",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-cyberpunk-chivalry",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-this-regression-is-too-much",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-solo-leveling-ragnarok",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-logging-out-is-too-hard",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-murim-psychopath",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-reincarnated-sword-demon",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-prince-rage",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-the-academy-s-weapon-replicator",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-damn-reincarnation",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-11-26T19:42:02.512159+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-cyberpunk-chivalry",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-killer-pietro",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-regressor-of-the-fallen-family",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-the-youngest-son-of-the-eunhae-merchant-group",
@@ -732,6 +654,24 @@
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
       "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-the-return-of-the-crazy-demon",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-the-hero-returns",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-doctors-rebirth",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
     }
   ],
   "titleChecks": {
@@ -936,59 +876,59 @@
       "status": "retained"
     },
     "asura-manhwa-terminally-ill-genius-dark-knight": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
       "status": "retained"
     },
     "asura-novel-cyberpunk-chivalry": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-this-regression-is-too-much": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-solo-leveling-ragnarok": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-logging-out-is-too-hard": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-murim-psychopath": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-reincarnated-sword-demon": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-prince-rage": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-the-academy-s-weapon-replicator": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-novel-damn-reincarnation": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
+      "status": "updated"
     },
     "asura-manhwa-cyberpunk-chivalry": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
       "status": "retained"
     },
     "asura-manhwa-killer-pietro": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
       "status": "retained"
     },
     "asura-manhwa-regressor-of-the-fallen-family": {
-      "lastAttemptAt": "2026-11-26T19:42:02.512159+00:00",
+      "lastAttemptAt": "2026-12-08T02:47:20.106108+00:00",
       "status": "retained"
     },
     "asura-manhwa-the-youngest-son-of-the-eunhae-merchant-group": {
@@ -1222,6 +1162,2317 @@
   },
   "sourceRequestsStopped": true,
   "lastCompleteCheckAt": "2026-11-12T05:31:09.996423+00:00",
-  "newChapters": [],
+  "newChapters": [
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 161,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/161"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 162,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/162"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 163,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/163"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 164,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/164"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 165,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/165"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 166,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/166"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 167,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/167"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 168,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/168"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 169,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/169"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 170,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/170"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 171,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/171"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 172,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/172"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 173,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/173"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 174,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/174"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 175,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/175"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 176,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/176"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 177,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/177"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 178,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/178"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 179,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/179"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 180,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/180"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 181,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/181"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 182,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/182"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 183,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/183"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 184,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/184"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 185,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/185"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 186,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/186"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 187,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/187"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 188,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/188"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 189,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/189"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 190,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/190"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 191,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/191"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 192,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/192"
+    },
+    {
+      "titleId": "asura-novel-cyberpunk-chivalry",
+      "title": "Cyberpunk Chivalry",
+      "number": 193,
+      "url": "https://asurascans.com/novels/cyberpunk-chivalry-c3ec229b/chapter/193"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 231,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/231"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 232,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/232"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 233,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/233"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 234,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/234"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 235,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/235"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 236,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/236"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 237,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/237"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 238,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/238"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 239,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/239"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 240,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/240"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 241,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/241"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 242,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/242"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 243,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/243"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 244,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/244"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 245,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/245"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 246,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/246"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 247,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/247"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 248,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/248"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 249,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/249"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 250,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/250"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 251,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/251"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 252,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/252"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 253,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/253"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 254,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/254"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 255,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/255"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 256,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/256"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 257,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/257"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 258,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/258"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 259,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/259"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 260,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/260"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 261,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/261"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 262,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/262"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 263,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/263"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 264,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/264"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 265,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/265"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 266,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/266"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 267,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/267"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 268,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/268"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 269,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/269"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 270,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/270"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 271,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/271"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 272,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/272"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 273,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/273"
+    },
+    {
+      "titleId": "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work",
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "number": 274,
+      "url": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work-c3ec229b/chapter/274"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 200,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/200"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 201,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/201"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 202,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/202"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 203,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/203"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 204,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/204"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 205,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/205"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 206,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/206"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 207,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/207"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 208,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/208"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 209,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/209"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 210,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/210"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 211,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/211"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 212,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/212"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 213,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/213"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 214,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/214"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 215,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/215"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 216,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/216"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 217,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/217"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 218,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/218"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 219,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/219"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 220,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/220"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 221,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/221"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 222,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/222"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 223,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/223"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 224,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/224"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 225,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/225"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 226,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/226"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 227,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/227"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 228,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/228"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 229,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/229"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 230,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/230"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 231,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/231"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 232,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/232"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 233,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/233"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 234,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/234"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 235,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/235"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 236,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/236"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 237,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/237"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 238,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/238"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 239,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/239"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 240,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/240"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 241,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/241"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 242,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/242"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 243,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/243"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 244,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/244"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 245,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/245"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 246,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/246"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 247,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/247"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 248,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/248"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 249,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/249"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 250,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/250"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 251,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/251"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 252,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/252"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 253,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/253"
+    },
+    {
+      "titleId": "asura-novel-this-regression-is-too-much",
+      "title": "This Regression is Too Much",
+      "number": 254,
+      "url": "https://asurascans.com/novels/this-regression-is-too-much-c3ec229b/chapter/254"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 244,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/244"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 245,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/245"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 246,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/246"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 247,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/247"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 248,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/248"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 249,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/249"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 250,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/250"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 251,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/251"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 252,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/252"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 253,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/253"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 254,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/254"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 255,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/255"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 256,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/256"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 257,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/257"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 258,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/258"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 259,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/259"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 260,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/260"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 261,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/261"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 262,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/262"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 263,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/263"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 264,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/264"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 265,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/265"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 266,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/266"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 267,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/267"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 268,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/268"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 269,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/269"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 270,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/270"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 271,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/271"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 272,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/272"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 273,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/273"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 274,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/274"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 275,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/275"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 276,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/276"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 277,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/277"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 278,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/278"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 279,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/279"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 280,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/280"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 281,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/281"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 282,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/282"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 283,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/283"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 284,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/284"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 285,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/285"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 286,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/286"
+    },
+    {
+      "titleId": "asura-novel-solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "number": 287,
+      "url": "https://asurascans.com/novels/solo-leveling-ragnarok-c3ec229b/chapter/287"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 242,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/242"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 243,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/243"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 244,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/244"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 245,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/245"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 246,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/246"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 247,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/247"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 248,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/248"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 249,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/249"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 250,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/250"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 251,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/251"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 252,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/252"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 253,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/253"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 254,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/254"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 255,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/255"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 256,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/256"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 257,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/257"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 258,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/258"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 259,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/259"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 260,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/260"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 261,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/261"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 262,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/262"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 263,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/263"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 264,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/264"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 265,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/265"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 266,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/266"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 267,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/267"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 268,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/268"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 269,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/269"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 270,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/270"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 271,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/271"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 272,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/272"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 273,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/273"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 274,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/274"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 275,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/275"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 276,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/276"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 277,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/277"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 278,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/278"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 279,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/279"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 280,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/280"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 281,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/281"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 282,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/282"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 283,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/283"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 284,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/284"
+    },
+    {
+      "titleId": "asura-novel-logging-out-is-too-hard",
+      "title": "Logging Out Is Too Hard",
+      "number": 285,
+      "url": "https://asurascans.com/novels/logging-out-is-too-hard-c3ec229b/chapter/285"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 221,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/221"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 222,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/222"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 223,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/223"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 224,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/224"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 225,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/225"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 226,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/226"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 227,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/227"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 228,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/228"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 229,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/229"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 230,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/230"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 231,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/231"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 232,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/232"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 233,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/233"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 234,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/234"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 235,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/235"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 236,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/236"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 237,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/237"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 238,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/238"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 239,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/239"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 240,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/240"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 241,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/241"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 242,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/242"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 243,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/243"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 244,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/244"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 245,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/245"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 246,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/246"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 247,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/247"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 248,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/248"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 249,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/249"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 250,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/250"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 251,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/251"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 252,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/252"
+    },
+    {
+      "titleId": "asura-novel-murim-psychopath",
+      "title": "Murim Psychopath",
+      "number": 253,
+      "url": "https://asurascans.com/novels/murim-psychopath-c3ec229b/chapter/253"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 145,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/145"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 146,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/146"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 147,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/147"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 148,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/148"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 149,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/149"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 150,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/150"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 151,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/151"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 152,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/152"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 153,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/153"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 154,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/154"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 155,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/155"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 156,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/156"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 157,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/157"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 158,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/158"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 159,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/159"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 160,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/160"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 161,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/161"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 162,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/162"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 163,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/163"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 164,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/164"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 165,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/165"
+    },
+    {
+      "titleId": "asura-novel-reincarnated-sword-demon",
+      "title": "Reincarnated Sword Demon",
+      "number": 166,
+      "url": "https://asurascans.com/novels/reincarnated-sword-demon-c3ec229b/chapter/166"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 132,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/132"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 133,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/133"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 134,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/134"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 135,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/135"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 136,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/136"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 137,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/137"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 138,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/138"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 139,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/139"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 140,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/140"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 141,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/141"
+    },
+    {
+      "titleId": "asura-novel-prince-rage",
+      "title": "Prince Rage",
+      "number": 142,
+      "url": "https://asurascans.com/novels/prince-rage-c3ec229b/chapter/142"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 268,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/268"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 269,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/269"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 270,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/270"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 271,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/271"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 272,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/272"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 273,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/273"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 274,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/274"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 275,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/275"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 276,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/276"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 277,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/277"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 278,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/278"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 279,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/279"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 280,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/280"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 281,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/281"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 282,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/282"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 283,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/283"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 284,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/284"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 285,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/285"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 286,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/286"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 287,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/287"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 288,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/288"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 289,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/289"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 290,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/290"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 291,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/291"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 292,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/292"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 293,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/293"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 294,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/294"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 295,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/295"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 296,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/296"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 297,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/297"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 298,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/298"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 299,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/299"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 300,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/300"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 301,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/301"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 302,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/302"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 303,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/303"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 304,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/304"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 305,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/305"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 306,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/306"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 307,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/307"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 308,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/308"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 309,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/309"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 310,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/310"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 311,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/311"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 312,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/312"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 313,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/313"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 314,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/314"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 315,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/315"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 316,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/316"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 317,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/317"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 318,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/318"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 319,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/319"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 320,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/320"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 321,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/321"
+    },
+    {
+      "titleId": "asura-novel-the-academy-s-weapon-replicator",
+      "title": "The Academy’s Weapon Replicator",
+      "number": 322,
+      "url": "https://asurascans.com/novels/the-academy-s-weapon-replicator-c3ec229b/chapter/322"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 357,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/357"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 358,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/358"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 359,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/359"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 360,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/360"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 361,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/361"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 362,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/362"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 363,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/363"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 364,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/364"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 365,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/365"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 366,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/366"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 367,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/367"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 368,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/368"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 369,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/369"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 370,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/370"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 371,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/371"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 372,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/372"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 373,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/373"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 374,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/374"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 375,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/375"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 376,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/376"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 377,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/377"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 378,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/378"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 379,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/379"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 380,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/380"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 381,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/381"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 382,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/382"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 383,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/383"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 384,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/384"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 385,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/385"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 386,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/386"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 387,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/387"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 388,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/388"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 389,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/389"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 390,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/390"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 391,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/391"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 392,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/392"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 393,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/393"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 394,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/394"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 395,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/395"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 396,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/396"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 397,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/397"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 398,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/398"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 399,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/399"
+    },
+    {
+      "titleId": "asura-novel-damn-reincarnation",
+      "title": "Damn Reincarnation",
+      "number": 400,
+      "url": "https://asurascans.com/novels/damn-reincarnation-c3ec229b/chapter/400"
+    }
+  ],
   "portraitsAwaitingReview": 1229
 }
