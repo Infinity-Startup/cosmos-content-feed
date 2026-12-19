@@ -1,89 +1,41 @@
 {
-  "checkedAt": "2026-12-19T13:18:49.589144+00:00",
+  "checkedAt": "2026-12-19T17:27:47.879048+00:00",
   "titlesTotal": 121,
-  "titlesChecked": 8,
+  "titlesChecked": 10,
   "titlesUpdated": 5,
-  "titlesAlreadyFresh": 0,
-  "titlesRetained": 116,
+  "titlesAlreadyFresh": 5,
+  "titlesRetained": 111,
   "status": "partial",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-childhood-zenith",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-star-swordmaster",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-extras-academy",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
       "titleId": "asura-manhwa-returned-player",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-steel-eating",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-scheming-demon",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-limitless-predation",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-gallery-wild",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-dungeon-painter",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-roleplayer",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-06T20:38:20.938408+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-murim-login",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-absolute-regression",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-reincarnation-of-the-fist-king",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-return-of-the-unrivaled-spear-knight",
@@ -702,6 +654,24 @@
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-17T02:25:34.261851+00:00",
       "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-childhood-zenith",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-star-swordmaster",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-extras-academy",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
     }
   ],
   "titleChecks": {
@@ -811,23 +781,23 @@
     },
     "asura-novel-grimoire": {
       "lastAttemptAt": "2026-12-19T13:18:49.589144+00:00",
-      "status": "updated"
+      "status": "fresh_today"
     },
     "asura-novel-cultivation-demon-extermination": {
       "lastAttemptAt": "2026-12-19T13:18:49.589144+00:00",
-      "status": "updated"
+      "status": "fresh_today"
     },
     "asura-novel-martial-genius": {
       "lastAttemptAt": "2026-12-19T13:18:49.589144+00:00",
-      "status": "updated"
+      "status": "fresh_today"
     },
     "asura-novel-girlfriend-dragon": {
       "lastAttemptAt": "2026-12-19T13:18:49.589144+00:00",
-      "status": "updated"
+      "status": "fresh_today"
     },
     "asura-novel-newbie-civil-servant": {
       "lastAttemptAt": "2026-12-19T13:18:49.589144+00:00",
-      "status": "updated"
+      "status": "fresh_today"
     },
     "asura-manhwa-childhood-zenith": {
       "lastAttemptAt": "2026-12-19T13:18:49.589144+00:00",
@@ -842,43 +812,43 @@
       "status": "retained"
     },
     "asura-manhwa-returned-player": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
       "status": "retained"
     },
     "asura-manhwa-steel-eating": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
       "status": "retained"
     },
     "asura-novel-scheming-demon": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
+      "status": "updated"
     },
     "asura-novel-limitless-predation": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
+      "status": "updated"
     },
     "asura-novel-gallery-wild": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
+      "status": "updated"
     },
     "asura-novel-dungeon-painter": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
+      "status": "updated"
     },
     "asura-novel-roleplayer": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
+      "status": "updated"
     },
     "asura-manhwa-murim-login": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
       "status": "retained"
     },
     "asura-manhwa-absolute-regression": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
       "status": "retained"
     },
     "asura-manhwa-reincarnation-of-the-fist-king": {
-      "lastAttemptAt": "2026-12-06T20:38:20.938408+00:00",
+      "lastAttemptAt": "2026-12-19T17:27:47.879048+00:00",
       "status": "retained"
     },
     "asura-manhwa-return-of-the-unrivaled-spear-knight": {
@@ -1194,778 +1164,1120 @@
   "lastCompleteCheckAt": "2026-11-12T05:31:09.996423+00:00",
   "newChapters": [
     {
-      "titleId": "asura-novel-grimoire",
-      "title": "Pick Up a Grimoire, Become a Mage",
-      "number": 157,
-      "url": "https://asurascans.com/novels/i-picked-up-a-grimoire-and-became-a-wizard-a2cee785/chapter/157"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 232,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/232"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 233,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/233"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 234,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/234"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 235,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/235"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 236,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/236"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 237,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/237"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 238,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/238"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 239,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/239"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 240,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/240"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 241,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/241"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 242,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/242"
-    },
-    {
-      "titleId": "asura-novel-cultivation-demon-extermination",
-      "title": "The Tale of Cultivation and Demon Extermination",
-      "number": 243,
-      "url": "https://asurascans.com/novels/the-tale-of-cultivation-and-demon-extermination-a2cee785/chapter/243"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 495,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/495"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 496,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/496"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 497,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/497"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 498,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/498"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 499,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/499"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 500,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/500"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 501,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/501"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 502,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/502"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 503,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/503"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 504,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/504"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 505,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/505"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 506,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/506"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 507,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/507"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 508,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/508"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 509,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/509"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 510,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/510"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 511,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/511"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 512,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/512"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 513,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/513"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 514,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/514"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 515,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/515"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 516,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/516"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 517,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/517"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 518,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/518"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 519,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/519"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 520,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/520"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 521,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/521"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 522,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/522"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 523,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/523"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 524,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/524"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 525,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/525"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 526,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/526"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 527,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/527"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 528,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/528"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 529,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/529"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 530,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/530"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 531,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/531"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 532,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/532"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 533,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/533"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 534,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/534"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 535,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/535"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 536,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/536"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 537,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/537"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 538,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/538"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 539,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/539"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 540,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/540"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 541,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/541"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 542,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/542"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 543,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/543"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 544,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/544"
-    },
-    {
-      "titleId": "asura-novel-martial-genius",
-      "title": "The Martial Genius Who Remembers Everything",
-      "number": 545,
-      "url": "https://asurascans.com/novels/the-martial-genius-who-remembers-everything-a2cee785/chapter/545"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 171,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/171"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 172,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/172"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 173,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/173"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 174,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/174"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 175,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/175"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 176,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/176"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 177,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/177"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 178,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/178"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 179,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/179"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 180,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/180"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 181,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/181"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 182,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/182"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 183,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/183"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 184,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/184"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 185,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/185"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 186,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/186"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 187,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/187"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 188,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/188"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 189,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/189"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 190,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/190"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 191,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/191"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 192,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/192"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 193,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/193"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 194,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/194"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 195,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/195"
-    },
-    {
-      "titleId": "asura-novel-girlfriend-dragon",
-      "title": "My Girlfriend Returned as a Dragon",
-      "number": 196,
-      "url": "https://asurascans.com/novels/my-girlfriend-returned-as-a-dragon-a2cee785/chapter/196"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 249,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/249"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 250,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/250"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 251,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/251"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 252,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/252"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/252"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 253,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/253"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/253"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 254,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/254"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/254"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 255,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/255"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/255"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 256,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/256"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/256"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 257,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/257"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/257"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 258,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/258"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/258"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 259,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/259"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/259"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 260,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/260"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/260"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 261,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/261"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/261"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-scheming-demon",
+      "title": "Whispers of a Scheming Demon",
       "number": 262,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/262"
+      "url": "https://asurascans.com/novels/whispers-of-a-scheming-demon-a2cee785/chapter/262"
     },
     {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 263,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/263"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 264,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/264"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 265,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/265"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 266,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/266"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 267,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/267"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 268,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/268"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 269,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/269"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 270,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/270"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 271,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/271"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 272,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/272"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 273,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/273"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 274,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/274"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 275,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/275"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 276,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/276"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 277,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/277"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 278,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/278"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 279,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/279"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 280,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/280"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 281,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/281"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 282,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/282"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 283,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/283"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 284,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/284"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 285,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/285"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "number": 286,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/286"
-    },
-    {
-      "titleId": "asura-novel-newbie-civil-servant",
-      "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
       "number": 287,
-      "url": "https://asurascans.com/novels/the-newbie-civil-servant-hunts-villains-before-going-home-a2cee785/chapter/287"
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/287"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 288,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/288"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 289,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/289"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 290,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/290"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 291,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/291"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 292,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/292"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 293,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/293"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 294,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/294"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 295,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/295"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 296,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/296"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 297,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/297"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 298,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/298"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 299,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/299"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 300,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/300"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 301,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/301"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 302,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/302"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 303,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/303"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 304,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/304"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 305,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/305"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 306,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/306"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 307,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/307"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 308,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/308"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 309,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/309"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 310,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/310"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 311,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/311"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 312,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/312"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 313,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/313"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 314,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/314"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 315,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/315"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 316,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/316"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 317,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/317"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 318,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/318"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 319,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/319"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 320,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/320"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 321,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/321"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 322,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/322"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 323,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/323"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 324,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/324"
+    },
+    {
+      "titleId": "asura-novel-limitless-predation",
+      "title": "Limitless Predation",
+      "number": 325,
+      "url": "https://asurascans.com/novels/limitless-predation-a2cee785/chapter/325"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 335,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/335"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 336,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/336"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 337,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/337"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 338,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/338"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 339,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/339"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 340,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/340"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 341,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/341"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 342,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/342"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 343,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/343"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 344,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/344"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 345,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/345"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 346,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/346"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 347,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/347"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 348,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/348"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 349,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/349"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 350,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/350"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 351,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/351"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 352,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/352"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 353,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/353"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 354,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/354"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 355,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/355"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 356,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/356"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 357,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/357"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 358,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/358"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 359,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/359"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 360,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/360"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 361,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/361"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 362,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/362"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 363,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/363"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 364,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/364"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 365,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/365"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 366,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/366"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 367,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/367"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 368,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/368"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 369,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/369"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 370,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/370"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 371,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/371"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 372,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/372"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 373,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/373"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 374,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/374"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 375,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/375"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 376,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/376"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 377,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/377"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 378,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/378"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 379,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/379"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 380,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/380"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 381,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/381"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 382,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/382"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 383,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/383"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 384,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/384"
+    },
+    {
+      "titleId": "asura-novel-gallery-wild",
+      "title": "Got a Gallery in the Wild",
+      "number": 385,
+      "url": "https://asurascans.com/novels/got-a-gallery-in-the-wild-a2cee785/chapter/385"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 392,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/392"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 393,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/393"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 394,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/394"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 395,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/395"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 396,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/396"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 397,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/397"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 398,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/398"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 399,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/399"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 400,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/400"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 401,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/401"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 402,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/402"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 403,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/403"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 404,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/404"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 405,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/405"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 406,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/406"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 407,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/407"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 408,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/408"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 409,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/409"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 410,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/410"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 411,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/411"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 412,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/412"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 413,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/413"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 414,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/414"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 415,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/415"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 416,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/416"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 417,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/417"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 418,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/418"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 419,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/419"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 420,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/420"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 421,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/421"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 422,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/422"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 423,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/423"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 424,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/424"
+    },
+    {
+      "titleId": "asura-novel-dungeon-painter",
+      "title": "A Painter Who Draws Dungeons",
+      "number": 425,
+      "url": "https://asurascans.com/novels/a-painter-who-draws-dungeons-a2cee785/chapter/425"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 431,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/431"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 432,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/432"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 433,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/433"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 434,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/434"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 435,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/435"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 436,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/436"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 437,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/437"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 438,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/438"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 439,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/439"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 440,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/440"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 441,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/441"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 442,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/442"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 443,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/443"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 444,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/444"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 445,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/445"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 446,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/446"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 447,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/447"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 448,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/448"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 449,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/449"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 450,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/450"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 451,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/451"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 452,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/452"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 453,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/453"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 454,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/454"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 455,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/455"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 456,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/456"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 457,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/457"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 458,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/458"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 459,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/459"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 460,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/460"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 461,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/461"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 462,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/462"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 463,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/463"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 464,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/464"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 465,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/465"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 466,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/466"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 467,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/467"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 468,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/468"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 469,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/469"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 470,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/470"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 471,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/471"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 472,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/472"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 473,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/473"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 474,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/474"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 475,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/475"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 476,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/476"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 477,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/477"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 478,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/478"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 479,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/479"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 480,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/480"
+    },
+    {
+      "titleId": "asura-novel-roleplayer",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "number": 481,
+      "url": "https://asurascans.com/novels/is-it-bad-that-the-main-character-s-a-roleplayer-a2cee785/chapter/481"
     }
   ],
   "portraitsAwaitingReview": 1229
