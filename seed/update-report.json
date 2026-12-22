@@ -1,113 +1,29 @@
 {
-  "checkedAt": "2026-12-21T21:31:55.235788+00:00",
+  "checkedAt": "2026-12-22T01:37:02.033716+00:00",
   "titlesTotal": 121,
-  "titlesChecked": 3,
-  "titlesUpdated": 0,
+  "titlesChecked": 14,
+  "titlesUpdated": 11,
   "titlesAlreadyFresh": 0,
-  "titlesRetained": 121,
-  "status": "blocked",
+  "titlesRetained": 110,
+  "status": "partial",
   "titleFailures": [
     {
-      "titleId": "asura-manhwa-academys-genius-swordmaster",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-bad-born-blood",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "asura-manhwa-the-reincarnated-assassin-is-a-genius-swordsman",
-      "reason": "HTTP Error 403: Forbidden",
-      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": false
-    },
-    {
-      "titleId": "regressor-blind-saint",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-first-prince",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-raising-villains",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-black-badger",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-demon-king",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-copying-skills",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-ode-brave",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-solo-swordmaster",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-star-swordmaster",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-regressing-knight",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
-      "titleId": "asura-novel-shepherd-wizard",
-      "reason": "Deferred after source rate limit or repeated verification requests",
-      "lastSuccessfulCheckAt": "2026-12-11T06:24:49.395559+00:00",
-      "deferred": true
-    },
-    {
       "titleId": "asura-manhwa-barbarian",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-regressed-mercenary",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-pick-me-up",
-      "reason": "Deferred after source rate limit or repeated verification requests",
+      "reason": "HTTP Error 403: Forbidden",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
-      "deferred": true
+      "deferred": false
     },
     {
       "titleId": "asura-manhwa-overgeared",
@@ -732,63 +648,81 @@
       "reason": "Deferred after source rate limit or repeated verification requests",
       "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
       "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-academys-genius-swordmaster",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-bad-born-blood",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
+    },
+    {
+      "titleId": "asura-manhwa-the-reincarnated-assassin-is-a-genius-swordsman",
+      "reason": "Deferred after source rate limit or repeated verification requests",
+      "lastSuccessfulCheckAt": "2026-11-11T14:30:33.237369+00:00",
+      "deferred": true
     }
   ],
   "titleChecks": {
     "regressor-blind-saint": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-first-prince": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-raising-villains": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-black-badger": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-demon-king": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-copying-skills": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-ode-brave": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-solo-swordmaster": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-star-swordmaster": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-regressing-knight": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-novel-shepherd-wizard": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
-      "status": "retained"
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
+      "status": "updated"
     },
     "asura-manhwa-barbarian": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
       "status": "retained"
     },
     "asura-manhwa-regressed-mercenary": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
       "status": "retained"
     },
     "asura-manhwa-pick-me-up": {
-      "lastAttemptAt": "2026-12-11T06:24:49.395559+00:00",
+      "lastAttemptAt": "2026-12-22T01:37:02.033716+00:00",
       "status": "retained"
     },
     "asura-manhwa-overgeared": {
@@ -1222,6 +1156,1213 @@
   },
   "sourceRequestsStopped": true,
   "lastCompleteCheckAt": "2026-11-12T05:31:09.996423+00:00",
-  "newChapters": [],
+  "newChapters": [
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 245,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/245"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 246,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/246"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 247,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/247"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 248,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/248"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 249,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/249"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 250,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/250"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 251,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/251"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 252,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/252"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 253,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/253"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 254,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/254"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 255,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/255"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 256,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/256"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 257,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/257"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 258,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/258"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 259,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/259"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 260,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/260"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 261,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/261"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 262,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/262"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 263,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/263"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 264,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/264"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 265,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/265"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 266,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/266"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 267,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/267"
+    },
+    {
+      "titleId": "regressor-blind-saint",
+      "title": "The Regressor and the Blind Saint",
+      "number": 268,
+      "url": "https://asurascans.com/novels/the-regressor-and-the-blind-saint-6e0e08db/chapter/268"
+    },
+    {
+      "titleId": "asura-novel-first-prince",
+      "title": "I Became the First Prince: Legend of Sword's Song",
+      "number": 360,
+      "url": "https://asurascans.com/novels/i-became-the-first-prince-legend-of-swords-song-6e0e08db/chapter/360"
+    },
+    {
+      "titleId": "asura-novel-first-prince",
+      "title": "I Became the First Prince: Legend of Sword's Song",
+      "number": 361,
+      "url": "https://asurascans.com/novels/i-became-the-first-prince-legend-of-swords-song-6e0e08db/chapter/361"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 385,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/385"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 386,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/386"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 387,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/387"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 388,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/388"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 389,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/389"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 390,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/390"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 391,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/391"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 392,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/392"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 393,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/393"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 394,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/394"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 395,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/395"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 396,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/396"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 397,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/397"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 398,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/398"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 399,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/399"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 400,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/400"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 401,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/401"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 402,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/402"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 403,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/403"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 404,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/404"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 405,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/405"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 406,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/406"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 407,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/407"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 408,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/408"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 409,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/409"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 410,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/410"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 411,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/411"
+    },
+    {
+      "titleId": "asura-novel-raising-villains",
+      "title": "Raising Villains the Right Way",
+      "number": 412,
+      "url": "https://asurascans.com/novels/raising-villains-the-right-way-6e0e08db/chapter/412"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 280,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/280"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 281,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/281"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 282,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/282"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 283,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/283"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 284,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/284"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 285,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/285"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 286,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/286"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 287,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/287"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 288,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/288"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 289,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/289"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 290,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/290"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 291,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/291"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 292,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/292"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 293,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/293"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 294,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/294"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 295,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/295"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 296,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/296"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 297,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/297"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 298,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/298"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 299,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/299"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 300,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/300"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 301,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/301"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 302,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/302"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 303,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/303"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 304,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/304"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 305,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/305"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 306,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/306"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 307,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/307"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 308,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/308"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 309,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/309"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 310,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/310"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 311,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/311"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 312,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/312"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 313,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/313"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 314,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/314"
+    },
+    {
+      "titleId": "asura-novel-black-badger",
+      "title": "Black Badger",
+      "number": 315,
+      "url": "https://asurascans.com/novels/black-badger-6e0e08db/chapter/315"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 224,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/224"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 225,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/225"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 226,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/226"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 227,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/227"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 228,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/228"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 229,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/229"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 230,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/230"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 231,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/231"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 232,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/232"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 233,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/233"
+    },
+    {
+      "titleId": "asura-novel-copying-skills",
+      "title": "Copying Skills with Affinity!",
+      "number": 234,
+      "url": "https://asurascans.com/novels/copying-skills-with-affinity-6e0e08db/chapter/234"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 279,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/279"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 280,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/280"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 281,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/281"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 282,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/282"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 283,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/283"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 284,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/284"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 285,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/285"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 286,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/286"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 287,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/287"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 288,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/288"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 289,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/289"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 290,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/290"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 291,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/291"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 292,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/292"
+    },
+    {
+      "titleId": "asura-novel-ode-brave",
+      "title": "Ode of the Brave",
+      "number": 293,
+      "url": "https://asurascans.com/novels/ode-of-the-brave-6e0e08db/chapter/293"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 440,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/440"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 441,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/441"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 442,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/442"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 443,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/443"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 444,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/444"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 445,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/445"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 446,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/446"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 447,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/447"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 448,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/448"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 449,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/449"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 450,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/450"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 451,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/451"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 452,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/452"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 453,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/453"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 454,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/454"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 455,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/455"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 456,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/456"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 457,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/457"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 458,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/458"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 459,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/459"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 460,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/460"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 461,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/461"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 462,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/462"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 463,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/463"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 464,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/464"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 465,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/465"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 466,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/466"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 467,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/467"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 468,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/468"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 469,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/469"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 470,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/470"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 471,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/471"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 472,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/472"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 473,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/473"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 474,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/474"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 475,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/475"
+    },
+    {
+      "titleId": "asura-novel-solo-swordmaster",
+      "title": "Solo Swordmaster",
+      "number": 476,
+      "url": "https://asurascans.com/novels/solo-swordmaster-6e0e08db/chapter/476"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 301,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/301"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 302,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/302"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 303,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/303"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 304,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/304"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 305,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/305"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 306,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/306"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 307,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/307"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 308,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/308"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 309,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/309"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 310,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/310"
+    },
+    {
+      "titleId": "asura-novel-star-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "number": 311,
+      "url": "https://asurascans.com/novels/star-embracing-swordmaster-6e0e08db/chapter/311"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 765,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/765"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 766,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/766"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 767,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/767"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 768,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/768"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 769,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/769"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 770,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/770"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 771,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/771"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 772,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/772"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 773,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/773"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 774,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/774"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 775,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/775"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 776,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/776"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 777,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/777"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 778,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/778"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 779,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/779"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 780,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/780"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 781,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/781"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 782,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/782"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 783,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/783"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 784,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/784"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 785,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/785"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 786,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/786"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 787,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/787"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 788,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/788"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 789,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/789"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 790,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/790"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 791,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/791"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 792,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/792"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 793,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/793"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 794,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/794"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 795,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/795"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 796,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/796"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 797,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/797"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 798,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/798"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 799,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/799"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 800,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/800"
+    },
+    {
+      "titleId": "asura-novel-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "number": 801,
+      "url": "https://asurascans.com/novels/eternally-regressing-knight-6e0e08db/chapter/801"
+    }
+  ],
   "portraitsAwaitingReview": 1229
 }
