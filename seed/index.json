@@ -1,28 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T11:15:35.127615+00:00",
+  "checkedAt": "2027-01-01T18:55:15.778380+00:00",
   "titles": {
-    "asura-manhwa-the-return-of-the-crazy-demon": {
-      "seriesUrl": "https://asurascans.com/comics/the-return-of-the-crazy-demon-ab39de10",
-      "chapterCount": 221,
-      "checkedAt": "2026-11-11T14:30:33.237369+00:00",
-      "firstChapter": 1,
-      "latestPublishedAt": "2026-11-08T00:57:18.908691Z"
-    },
-    "asura-manhwa-the-hero-returns": {
-      "seriesUrl": "https://asurascans.com/comics/the-hero-returns-ab39de10",
-      "chapterCount": 178,
-      "checkedAt": "2026-11-11T14:30:33.237369+00:00",
-      "firstChapter": 1,
-      "latestPublishedAt": "2026-11-07T17:34:22.651408Z"
-    },
-    "asura-manhwa-doctors-rebirth": {
-      "seriesUrl": "https://asurascans.com/comics/doctors-rebirth-ab39de10",
-      "chapterCount": 250,
-      "checkedAt": "2026-11-11T14:30:33.237369+00:00",
-      "firstChapter": 1,
-      "latestPublishedAt": "2026-11-07T17:08:25.209102Z"
-    },
     "asura-manhwa-terminally-ill-genius-dark-knight": {
       "seriesUrl": "https://asurascans.com/comics/terminally-ill-genius-dark-knight-ab39de10",
       "chapterCount": 172,
@@ -32,62 +11,62 @@
     },
     "asura-novel-cyberpunk-chivalry": {
       "seriesUrl": "https://asurascans.com/novels/cyberpunk-chivalry",
-      "chapterCount": 223,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 247,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-got-dropped-into-a-ghost-story-still-gotta-work": {
       "seriesUrl": "https://asurascans.com/novels/got-dropped-into-a-ghost-story-still-gotta-work",
-      "chapterCount": 308,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 332,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-this-regression-is-too-much": {
       "seriesUrl": "https://asurascans.com/novels/this-regression-is-too-much",
-      "chapterCount": 298,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 334,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-solo-leveling-ragnarok": {
       "seriesUrl": "https://asurascans.com/novels/solo-leveling-ragnarok",
-      "chapterCount": 320,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 344,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 0
     },
     "asura-novel-logging-out-is-too-hard": {
       "seriesUrl": "https://asurascans.com/novels/logging-out-is-too-hard",
-      "chapterCount": 321,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 345,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-murim-psychopath": {
       "seriesUrl": "https://asurascans.com/novels/murim-psychopath",
       "chapterCount": 282,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-reincarnated-sword-demon": {
       "seriesUrl": "https://asurascans.com/novels/reincarnated-sword-demon",
-      "chapterCount": 192,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 216,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-prince-rage": {
       "seriesUrl": "https://asurascans.com/novels/prince-rage",
-      "chapterCount": 156,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 168,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 0
     },
     "asura-novel-the-academy-s-weapon-replicator": {
       "seriesUrl": "https://asurascans.com/novels/the-academy-s-weapon-replicator",
-      "chapterCount": 369,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 405,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-novel-damn-reincarnation": {
       "seriesUrl": "https://asurascans.com/novels/damn-reincarnation",
-      "chapterCount": 443,
-      "checkedAt": "2026-12-20T13:27:45.505846+00:00",
+      "chapterCount": 479,
+      "checkedAt": "2027-01-01T18:55:15.778380+00:00",
       "firstChapter": 1
     },
     "asura-manhwa-cyberpunk-chivalry": {
@@ -817,6 +796,27 @@
       "checkedAt": "2026-11-11T14:30:33.237369+00:00",
       "firstChapter": 1,
       "latestPublishedAt": "2026-11-08T09:19:40.91301Z"
+    },
+    "asura-manhwa-the-return-of-the-crazy-demon": {
+      "seriesUrl": "https://asurascans.com/comics/the-return-of-the-crazy-demon-ab39de10",
+      "chapterCount": 221,
+      "checkedAt": "2026-11-11T14:30:33.237369+00:00",
+      "firstChapter": 1,
+      "latestPublishedAt": "2026-11-08T00:57:18.908691Z"
+    },
+    "asura-manhwa-the-hero-returns": {
+      "seriesUrl": "https://asurascans.com/comics/the-hero-returns-ab39de10",
+      "chapterCount": 178,
+      "checkedAt": "2026-11-11T14:30:33.237369+00:00",
+      "firstChapter": 1,
+      "latestPublishedAt": "2026-11-07T17:34:22.651408Z"
+    },
+    "asura-manhwa-doctors-rebirth": {
+      "seriesUrl": "https://asurascans.com/comics/doctors-rebirth-ab39de10",
+      "chapterCount": 250,
+      "checkedAt": "2026-11-11T14:30:33.237369+00:00",
+      "firstChapter": 1,
+      "latestPublishedAt": "2026-11-07T17:08:25.209102Z"
     }
   }
 }
